@@ -1,0 +1,16 @@
+{
+    "title": "Blueberry",
+    "name": "blueberry",
+    "author": "CheataCMS",
+    "description": "قالب فروشگاهی چندمنظوره با طراحی مدرن، سبد خرید، وبلاگ و صفحات فروشگاه",
+    "keywords": "فروشگاه,ایکامرس,موادغذایی,وبلاگ,بلوبری",
+    "email": "admin@cheatacms.local",
+    "version": "1.0.0",
+    "site": "https://github.com",
+    "asset": "default",
+    "database": {
+        "migrate": true,
+        "seed": true,
+        "seeders": ["DatabaseSeeder"]
+    }
+}
