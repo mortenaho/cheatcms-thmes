@@ -1,0 +1,16 @@
+{
+    "title": "Nova",
+    "name": "nova",
+    "author": "CheataCMS",
+    "description": "قالب شرکتی مدرن با هیرو تمام‌صفحه، گرید بنتو، انیمیشن اسکرول و طراحی واکنش‌گرا",
+    "keywords": "مدرن,مینیمال,شرکتی,وبلاگ",
+    "email": "admin@cheatacms.local",
+    "version": "2.0.0",
+    "site": "https://github.com",
+    "asset": "default",
+    "database": {
+        "migrate": true,
+        "seed": true,
+        "seeders": ["DatabaseSeeder"]
+    }
+}

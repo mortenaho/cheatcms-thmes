@@ -1,0 +1,49 @@
+[
+    {
+        "folder": "main",
+        "themeJson": "main/theme.json",
+        "screenshot": "main/screenshot.png",
+        "title": " قالب پیش فرض",
+        "name": "main",
+        "author": "سید مرتضی حسینی",
+        "description": "قالب شرکتی و فروشگاهی  ",
+        "keywords": ",فروشگاه,فناوری,تکنولوژی",
+        "email": "mortnaho@gmail.com",
+        "version": "1.1",
+        "site": "http://www.naw3.com",
+        "asset": "default"
+    },
+    {
+        "folder": "archiland",
+        "themeJson": "archiland/theme.json",
+        "screenshot": "archiland/screenshot.png",
+        "title": "آرچیلند",
+        "name": "archiland",
+        "author": "نوآوران البرز",
+        "description": " قالب شرکتی چند صفحه ",
+        "keywords": "الکترونیک و دیجیتال",
+        "email": "info@naw3.com",
+        "version": "1.0",
+        "site": "http://www.naw3.com",
+        "asset": "normal"
+    },
+    {
+        "folder": "nova",
+        "themeJson": "nova/theme.json",
+        "screenshot": "nova/public/screenshot.png",
+        "title": "Nova",
+        "name": "nova",
+        "author": "CheataCMS",
+        "description": "قالب شرکتی مدرن با هیرو تمام‌صفحه، گرید بنتو، انیمیشن اسکرول و طراحی واکنش‌گرا",
+        "keywords": "مدرن,مینیمال,شرکتی,وبلاگ",
+        "email": "admin@cheatacms.local",
+        "version": "2.0.0",
+        "site": "https://github.com",
+        "asset": "default",
+        "database": {
+            "migrate": true,
+            "seed": true,
+            "seeders": ["DatabaseSeeder"]
+        }
+    }
+]
